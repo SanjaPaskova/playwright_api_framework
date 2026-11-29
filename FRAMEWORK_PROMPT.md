@@ -201,7 +201,7 @@ Use the current major version of each action (check the action's GitHub page), p
 
 Write `README.md` for developers and testers who open the repository on GitHub, including people who have never seen this prompt. Describe the framework as it actually is. Use these sections, in this order:
 
-1. **Title and summary:** a title that explains the work (prompt-generated, API testing, token reuse, ISTQB best practices), what API it tests with a link to its documentation, and that `FRAMEWORK_PROMPT.md` is the source of truth.
+1. **Title and summary:** the title `Prompt-Generated Playwright API Test Framework (ISTQB TAE Best Practices)`, what API it tests with a link to its documentation, and that `FRAMEWORK_PROMPT.md` is the source of truth.
 2. **How the framework is generated from the prompt:** what the prompt contains, the steps the agent follows (explore the API, install tools, create files, verify, clean up), a table mapping each prompt section to the files it produces, how to regenerate, and the rule that changes go into the prompt first.
 3. **Using the prompt for your own API:** copy the prompt into an empty folder, fill in the placeholders (including the API docs URL), replace the behaviour table with your API's documented and observed behaviour, run it in Claude Code, and provide the password in `.env`.
 4. **Quick start:** Node version, `npm ci`, `cp .env.example .env`, `npm test`, `npm run report`. No browser install.

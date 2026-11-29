@@ -1,4 +1,4 @@
-# Prompt-Generated Playwright API Test Framework with Token Reuse (ISTQB TAE Practices)
+# Prompt-Generated Playwright API Test Framework (ISTQB TAE Best Practices)
 
 A minimal Playwright + TypeScript framework for **API testing** of [Restful Booker](https://restful-booker.herokuapp.com) ([API documentation](https://restful-booker.herokuapp.com/apidoc/index.html)). It authenticates once, saves the token, and reuses it so tests call protected endpoints without authenticating again. Every response body is validated against a [zod](https://zod.dev) schema.
 
